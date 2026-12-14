@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#14181f" />
+    <meta name="description" content="Barbu Dent Bleu Soccer: a 2026 remake of a 2008 phone game. 1-v-1 arcade football with a predictive AI opponent." />
+    <link rel="icon" href="./favicon.png" type="image/png" />
+    <title>Barbu Dent Bleu Soccer</title>
+  </head>
+  <body class="in-menu">
+    <main class="stage">
+      <div class="frame">
+        <canvas id="pitch" aria-label="Pitch"></canvas>
+        <header class="hud">
+          <div class="hud-team" id="hud-a"><span id="hud-a-name">BLOND</span><b id="hud-a-score">0</b></div>
+          <div class="hud-clock" id="hud-clock">00'</div>
+          <div class="hud-team right" id="hud-b"><b id="hud-b-score">0</b><span id="hud-b-name">BRUN</span></div>
+          <div class="hud-buttons">
+            <button id="btn-ai" title="Show the AI's thinking (V)">AI VIEW</button>
+            <button id="btn-sound" title="Sound">SND</button>
+            <button id="btn-pause" title="Pause (P)">II</button>
+          </div>
+        </header>
+        <div class="touch-kick" aria-hidden="true">KICK</div>
+        <div id="screens"></div>
+      </div>
+      <div class="touch-stick" aria-hidden="true"><i></i></div>
+      <div class="rotate-hint"><span class="phone"></span>Turn your phone sideways to play</div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

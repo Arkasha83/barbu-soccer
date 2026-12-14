@@ -1,0 +1,21 @@
+{
+  "name": "barbu-soccer",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Barbu Dent Bleu Soccer: a 2026 web remake of a 2008 J2ME game, with a predictive AI opponent",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "sim": "tsx scripts/simulate.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
