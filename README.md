@@ -1,5 +1,12 @@
 # Barbu Dent Bleu Soccer (2026 remake)
 
+[![CI](https://github.com/Arkasha83/barbu-soccer/actions/workflows/ci.yml/badge.svg)](https://github.com/Arkasha83/barbu-soccer/actions/workflows/ci.yml)
+
+**[▶ Play it in your browser](https://chris-ferrario.com/games/barbu-soccer)**
+
+![Barbu Dent Bleu Soccer in play, with the AI view showing the opponent's predicted ball path](docs/screenshot.jpg)
+
+
 A web remake of *Barbu Dent Bleu Soccer*, a 1-v-1 football game I made for J2ME phones in 2008 (ArkaCorp). It keeps the original's sprites, sounds, walled pitch, momentum physics and "GOAL!!!!" card, and adds a kick/power-shot button, a landscape pitch, and a new AI opponent.
 
 Play it: `npm install`, then `npm run dev` (http://localhost:5174).
